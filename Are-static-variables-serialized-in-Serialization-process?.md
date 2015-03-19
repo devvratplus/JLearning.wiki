@@ -1,5 +1,3 @@
-### Here is a list of Variables about whether they are serialized or not: 
-
 **Instance Variables:** These variables are serialized, so while deserialization we will get back the serialized state.
 
 **Static Varialbes:** These variables are not serialized, So while deserialization static variable value will loaded from the class.(Current value will be loaded.)
